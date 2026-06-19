@@ -1,0 +1,23 @@
+{
+  "name": "stremio-animesonline",
+  "version": "1.0.0",
+  "description": "Stremio addon for AnimesOnline.cloud - Watch anime directly in Stremio",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-cache": "^5.1.2",
+    "axios-retry": "^4.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["stremio", "addon", "anime", "animesonline"],
+  "license": "MIT"
+}
